@@ -129,6 +129,10 @@
 							<pattern>co.aikar.commands</pattern>
 							<shadedPattern>tc.oc.occ.database.acf</shadedPattern>
 						</relocation>
+						<relocation>
+							<pattern>org.slf4j</pattern>
+							<shadedPattern>tc.oc.occ.database.slf4j</shadedPattern>
+						</relocation>
 					</relocations>
 					<createDependencyReducedPom>false</createDependencyReducedPom>
 					<minimizeJar>true</minimizeJar>
@@ -136,6 +140,7 @@
 						<includes>
 							<include>co.aikar:*</include>
 							<include>com.zaxxer:*</include>
+							<include>org.slf4j:slf4j-api</include>
 							<include>redis.clients:jedis</include>
 							<include>org.apache.commons:commons-pool2</include>
 						</includes>
